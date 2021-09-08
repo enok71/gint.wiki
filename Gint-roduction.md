@@ -3,6 +3,7 @@
 
 You can use `*`, `/`, `+`, `-`, `%` and `divmod` arithmetic operators, as well as the corresponding `*=`, `+=`, `-=`. `/=`, `%=`. Shift operators `<<`, `>>` and power operator `**` are supported with `int` as right hand side. Boolean operators `&`, `|` and `^` support mixing `int` and `gint` operands (returning `gint`).
 <p>
+
 Use `gint` like this:
 
 ```
@@ -28,7 +29,7 @@ Use `gint` like this:
 32000
 ```
 
-Big numbers are no problems:
+Big numbers are processed efficiently:
 
 ```
 >>> a**2500
