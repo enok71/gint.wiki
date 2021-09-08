@@ -1,7 +1,7 @@
 `gint` is a light-weight Python package for GF(2) polynomial arithmetic written in C. It is excellent for writing your own error correcting algorithms in Python for e.g. embedded applications, or as an interactive calculator/lab/test tool for GF(2) polynomials.
 <p>
 
-You can use `*`, `/`, `+`, `-`, `%` and `divmod` arithmetic operators, as well as the corresponding `*=`, `+=`, `-=`. `/=`, `%=`. Shift operators `<<`, `>>` and power operator `**` are supported with `int` as right hand side. Boolean operators `&`, `|` and `^` support both `int` and `gint` mixed operators (returning `gint`).
+You can use `*`, `/`, `+`, `-`, `%` and `divmod` arithmetic operators, as well as the corresponding `*=`, `+=`, `-=`. `/=`, `%=`. Shift operators `<<`, `>>` and power operator `**` are supported with `int` as right hand side. Boolean operators `&`, `|` and `^` support mixing `int` and `gint` operands (returning `gint`).
 <p>
 Use `gint` like this:
 
