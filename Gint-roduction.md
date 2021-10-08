@@ -4,15 +4,21 @@
 You can use `*`, `/`, `+`, `-`, `%` and `divmod` arithmetic operators, as well as the corresponding `*=`, `+=`, `-=`. `/=`, `%=`. Shift operators `<<`, `>>` and power operator `**` are supported with `int` as right hand side. Boolean operators `&`, `|` and `^` support mixing `int` and `gint` operands (returning `gint`).
 <p>
 
+Bit size is currently limited to 9'000'000 bits. An exception is raised if the limit is exceeded in an arithmetic operation.
+
+Multiplication uses Karatsubas algorithm making it asymptotically O(n^1.58). Division uses Newton iteration for inverse, then multiplication, taking advantage of the Karatsuba implementation.
+
+Intel CLMUL and Armv7 poly8/16 SIMD instructions are optionally supported.
+
 Use `gint` like this:
 
 ```
 # pip install gint
 # python3
->>> from gint import gint
->>> a=gint(1000)
->>> b=gint(2500)
->>> b=gint(2500)
+>>> from gint import gint as gi
+>>> a=gi(1000)
+>>> b=gi(2500)
+>>> b=gi(2500)
 >>> a*b
 1943968
 >>> b/a
