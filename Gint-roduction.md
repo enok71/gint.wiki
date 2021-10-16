@@ -30,7 +30,7 @@ Use `gint` like this:
 436
 >>> divmod(b,a)
 (6, 436)
->>> b-gint(6)*a
+>>> b-gi(6)*a
 436
 >>> a&0xff
 232
@@ -38,7 +38,7 @@ Use `gint` like this:
 32000
 ```
 
-Big numbers are processed efficiently:
+Big numbers are processed efficiently. Multiplication of two 1000000-bit polynomes executes in seconds or less on a modern CPU core:
 
 ```
 >>> a**2500
