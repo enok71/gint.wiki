@@ -3,10 +3,10 @@ By default `gint` is built using a standard ISO/ANSI C 1999 implementation. This
 `gint` currently supports `Intel CLMUL` and `Armv7 Neon SIMD` extensions. If you have a processor with any of the supported instruction extensions and want to take advantage of it you need to set the `CFLAGS` environment variable to an appropriate value when building using `pip`.
 
 ```
-Extension         | CFLAGS                   | Performance gain
+Extension         | CFLAGS                    | Performance gain
 ====================================================
-x86_64 CLMUL      | -mcpu=native             | x 6
-armv7a Neon       | -mcpu=native -mfpu=neon  | x 2
+x86_64 CLMUL      | -march=native             | x 6
+armv7a Neon       | -march=native -mfpu=neon  | x 2
 ```
 
 The above CFLAGS values are for `gcc` C compiler. For other compiler brands the CFLAGS value may differ, consult the compiler documentation.
