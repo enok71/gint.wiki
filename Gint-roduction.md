@@ -10,10 +10,15 @@ Multiplication uses Karatsubas algorithm making it asymptotically O(n^1.58). Div
 
 Intel CLMUL and Armv7 poly8/16 SIMD instructions are optionally supported.
 
+Install `gint` easily using `pip`. Currently only source-code distribution is available so you will need a working C-compiler on your system to install `gint`:
+
+```
+# pip3 install gint
+```
+
 Use `gint` like this:
 
 ```
-# pip install gint
 # python3
 >>> from gint import gint as gi
 >>> a=gi(1000)
