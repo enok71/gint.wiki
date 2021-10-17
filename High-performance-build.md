@@ -7,6 +7,7 @@ Extension         | CFLAGS                    | Performance gain
 ====================================================
 x86_64 CLMUL      | -march=native             | x 6
 armv7a Neon       | -march=native -mfpu=neon  | x 2
+armv8a Crypto     | <not yet supported>       | x 6
 ```
 
 The above CFLAGS values are for `gcc` C compiler. For other compiler brands the CFLAGS value may differ, consult the compiler documentation.
