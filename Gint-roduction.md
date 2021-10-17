@@ -8,7 +8,7 @@ Bit size is currently limited to 9'000'000 bits. An exception is raised if the l
 
 Multiplication uses Karatsubas algorithm making it asymptotically O(n^1.58). Division uses Newton iteration for inverse, then multiplication, taking advantage of the Karatsuba implementation.
 
-Install `gint` using `pip`. Currently only source-code distribution is available so you will need a working C-compiler on your system to install `gint`:
+Install `gint` using `pip`. A few pre-compiled binaries for Linux and Mac-OS are available. If no matching binary is found the source-code distribution will be downloaded and compiled, so in that case you will need a working C-compiler on your system to install `gint`:
 
 ```
 # pip3 install gint
