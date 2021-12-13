@@ -4,11 +4,11 @@
 You can use `*`, `/`, `+`, `-`, `%` and `divmod` arithmetic operators, as well as the corresponding `*=`, `+=`, `-=`. `/=`, `%=`. Shift operators `<<`, `>>` and power operator `**` are supported with `int` as right hand side. Boolean operators `&`, `|` and `^` support mixing `int` and `gint` operands (returning `gint`).
 <p>
 
-Bit size is currently limited to 9'000'000 bits. An exception is raised if the limit is exceeded in an arithmetic operation.
+Bit size is by default limited to 9'000'000 bits. An exception is raised if the limit is exceeded in an arithmetic operation. The limit can be easily changed with the classmethods `get_MAX_BITS()` and `set_MAX_BITS(nbits)`. Setting the limit to `2^31` or higher could lead to problems on some platforms.
 
 Multiplication uses Karatsubas algorithm making it asymptotically O(n^1.58). Division uses Newton iteration for inverse, then multiplication, taking advantage of the Karatsuba implementation.
 
-Install `gint` using `pip`. A few pre-compiled binaries for Linux and Mac-OS are available. If no matching binary is found the source-code distribution will be downloaded and compiled, so in that case you will need a working C-compiler on your system to install `gint`:
+Install `gint` using `pip`. Generic pre-compiled binaries for Linux, Mac-OS and Windows are available. If no matching binary is found the source-code distribution will be downloaded and compiled, so in that case you will need a working C-compiler on your system to install `gint`. See also [High performance build](https://github.com/enok71/gint/wiki/High-performance-build) on how to compile a faster `gint` module taking advantage of machine instruction extensions.
 
 ```
 # pip3 install gint
@@ -38,7 +38,7 @@ Use `gint` like this:
 32000
 ```
 
-Big numbers are processed efficiently. Multiplication of two 1000000-bit polynomes executes in seconds or less on a modern CPU core:
+Big numbers are processed efficiently. Multiplication of two 1000000-bit polynomes executes in fractions of a second on a modern CPU core:
 
 ```
 >>> a**2500
