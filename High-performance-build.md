@@ -10,7 +10,7 @@ armv7a Neon       | -march=armv7-a -mfpu=neon | x 2
 armv8a Crypto     | -march=armv8-a+crypto     | x 6
 ```
 
-The above CFLAGS values are for `gcc` C compiler. For other compiler brands the CFLAGS value may differ, consult the compiler documentation. Other values for `-march=` may be beneficial depending on processor model. If the binary only needs to work on the build machine `-march=native` on x86_64 architecture will imply the `-msse4.1` and `mpclmul` options automatically, if the processor supports them. (On arm architectures `-march=native` does not seem to enable the necessary extensions.)
+The above CFLAGS values are for `gcc` C compiler. For other compiler brands the CFLAGS value may differ, consult the compiler documentation. Other values for `-march=` may be beneficial depending on processor model. If the binary only needs to work on the build machine `-march=native` on x86_64 architecture will imply the `-msse4.1` and `mpclmul` options automatically, if the processor supports them and gcc successfully detects the processors capabilities. In fact most Intel processors after 2010 and most AMD processors after 2013 supports SSE4.1 and CLMUL. On arm architectures `-march=native` often fails to enable the necessary extensions, because gcc fails to detect the processor features, so the explicit flags in the table above must be used. And - again - other compilers than gcc behave differently.
 
 For instance, to build `gint` using `gcc` with support for `x86_64 CLMUL` on a build host with that extension run:
 
