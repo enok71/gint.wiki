@@ -18,4 +18,4 @@ For instance, to build `gint` using `gcc` with support for `x86_64 CLMUL` on a b
 CFLAGS="-march=native" pip install --no-binary gint --force-reinstall gint
 ```
 
-The `-no-binary gint` flag guarantees that `gint` is really built from sourcecode and not downloaded as a pre-built binary. The `--force-reinstall` flag ensures that the rebuild takes place even if `gint` is already installed.
+The `--no-binary gint` flag guarantees that `gint` is really built from sourcecode and not downloaded as a pre-built binary. The `--force-reinstall` flag ensures that the rebuild takes place even if `gint` is already installed.
