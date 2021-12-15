@@ -5,12 +5,12 @@ By default `gint` is built using a standard ISO/ANSI C 1999 implementation. This
 ```
 Extension         | CFLAGS                    | Performance gain
 ====================================================
-x86_64 CLMUL      | -march=nehalem -mpclmul   | x 6
+x86_64 CLMUL      | -msse4.1 -mpclmul         | x 6
 armv7a Neon       | -march=armv7-a -mfpu=neon | x 2
 armv8a Crypto     | -march=armv8-a+crypto     | x 6
 ```
 
-The above CFLAGS values are for `gcc` C compiler. For other compiler brands the CFLAGS value may differ, consult the compiler documentation. Other values for `-march=` may be necessary depending on processor model. If the binary only needs to work on the build machine `-march=native` will usually work. 
+The above CFLAGS values are for `gcc` C compiler. For other compiler brands the CFLAGS value may differ, consult the compiler documentation. Other values for `-march=` may be beneficial depending on processor model. If the binary only needs to work on the build machine `-march=native` will imply the `-msse4.1` and `mpclmul` options automatically, if the processor supports them. 
 
 For instance, to build `gint` using `gcc` with support for `x86_64 CLMUL` on a build host with that extension run:
 
