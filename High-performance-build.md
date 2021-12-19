@@ -1,4 +1,4 @@
-By default `gint` is built using a standard ISO/ANSI C 1999 implementation. This makes things work without hazzle for all hardware and C compilers. However, it does not take advantage of any machine instruction extension for _carryless multiplication_. Some modern processors have such an extension which can significantly improve performance of Gallois multiplication and division.
+By default `gint` is built using a standard ISO/ANSI C 1999 implementation. This makes things work without hazzle for all hardware and C compilers. However, it does not take advantage of any machine instruction extension for _carryless multiplication_. Some modern processors have such an extension which can significantly improve performance for Galois polynomial multiplication and division.
 
 `gint` currently supports `Intel CLMUL`, `Armv7 Neon SIMD` and `Armv8 Crypto` extensions. If you have a processor with any of the supported instruction extensions and want to take advantage of it you need to set the `CFLAGS` environment variable to an appropriate value when building using `pip`.
 
